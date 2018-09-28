@@ -121,7 +121,7 @@ python3.7 train.py --epoch 50 --batch_size 10 --gpu --early_stop --num_layers 3
 
 ### training経過
 - かかった時間: 
-- 1epochの平均: 
+- 1epochの平均: 562[sec]
 - [結果のグラフ]()
 - [result png]()
 
@@ -130,8 +130,10 @@ python3.7 train.py --epoch 50 --batch_size 10 --gpu --early_stop --num_layers 3
 
 
 
-# HyperParameter(Random search to validation set)でのBiLSTMCRFでの結果
+# Characterの素性も加えてのBiLSTMCRFでの結果
 ### 実験条件
+##### Character
+- Char->CharEmbed-> 
 - Embed->LSTM->Linear->LogSoftmax->CRF
 - CostFunction: CRFのLOSSを最大に
 - Optimizer: SGD
