@@ -9,3 +9,7 @@ model: CharLSTMCRFTagger(
   (crf): CRF(num_tags=7)
 )
 ```
+
+
+## 結果
+[csv](https://www.dropbox.com/s/9jodvb9ib9qkdjo/result_epoch_char_bilstm_crf_201810122349_10bs.csv?dl=0)
